@@ -23,9 +23,9 @@ For every base place (a town / beach / hill area you can stay in for **max 2 day
 | Feature | Details |
 |---|---|
 | Atlas tab | 366 cards sorted by rating; filter by state / district / type; search; map with 366 pins |
-| Map | Leaflet + Esri tiles (Satellite + labels default, Satellite, Street, Topo), resizable split pane, "Scroll with page" toggle, "Big map" fullscreen |
+| Map | Leaflet + Esri tiles (Satellite + labels default, Satellite, Street, Topo), resizable left-right and map-photos dividers, "Scroll with page" toggle, "Big map" fullscreen. On phones the map + photos sit at the top, above the list |
 | Trek path | Click any trek/hill spot → its mapped trail is highlighted on the map (OpenStreetMap / Overpass geometry) with total km |
-| Photos & videos | Click a place or spot → photos and clips from Wikimedia Commons load in the grid window under the map |
+| Photos & videos | Click a place or spot → photos and clips from Wikimedia Commons load in the grid window under the map. Every place and spot also has its own **Map** and **Photos** buttons that jump straight to the map / photo panel |
 | Trek index | 168 treks & hills with altitude, difficulty and summit views |
 | Temples & gods | 528 temples with deity and the story |
 | Food index | 1,073 dishes with where to eat |
